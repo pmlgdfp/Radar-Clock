@@ -1,0 +1,107 @@
+# Radar Clock
+
+The radar clock, in UTC.
+
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Radar-Clock/releases/latest) · [Manual in PDF](manual/Radar-Clock-Manual-EN.pdf)
+
+![Radar Clock](images/radar-clock.png)
+
+### What it is
+
+The **Radar Clock** shows the UTC time in a small window.
+
+### What it is for
+
+- Always see the time.
+
+### What you need
+
+- EuroScope 3.2 (Windows) with the package of your vACC working.
+
+## Installation
+
+### What there is to download
+
+Everything is on the project page, under **Releases** (https://github.com/pmlgdfp/Radar-Clock/releases). Choose **one** of these files:
+
+| File | What it is for |
+|---|---|
+| `Radar-Clock-Setup.exe` | Installer. This is the easiest way. |
+| `Radar-Clock.zip` | The plug-in, this manual and the licences, to copy by hand. |
+| `Radar-Clock.dll` | Only the plug-in. |
+
+### With the installer
+
+1. Close EuroScope.
+2. Open **Radar-Clock-Setup.exe**. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. Choose the **Plugins** folder of the package of your vACC, inside the EuroScope folder (for example, `EuroScope\LPPC\Plugins`).
+4. Press **Install** and wait until it ends.
+
+### By hand
+
+1. Close EuroScope.
+2. Copy **Radar-Clock.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
+
+### Loading the plug-in in EuroScope
+
+1. Open EuroScope and press **OTHER SET**, then **Plug-ins...**
+2. Press **Load** and choose **Radar-Clock.dll**.
+3. Click **Radar Clock** in the list at the top. Below it, move the displays where you want to see it (for example, **Standard ES radar screen**) from the list **Forbidden to draw on types** to the list **Allowed to draw on types**, with the **<<** button.
+4. Press **Close**. When you close EuroScope, accept saving the profile.
+
+> [!TIP]
+> You can have several parts loaded at the same time: they join by themselves and do not disturb each other. If you want all of them at once, use the project **Radar-Tools**, which has everything in one file.
+
+### Updating and removing
+
+**To update:** close EuroScope and install over it, or replace **Radar-Clock.dll** with the new one. The positions of the windows are kept.
+
+**To remove:** in **OTHER SET** > **Plug-ins...**, select **Radar Clock**, press **Unload** and delete the file. EuroScope goes back to what it was: none of its files are changed.
+
+## The window
+
+### The Clock Window
+
+![The Clock Window](images/radar-clock-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | Title bar: drag it to move the window. The square on the right closes it. |
+| **2** | UTC time, with hours and minutes. |
+
+## Step by step
+
+### Opening and closing
+
+1. Type `.LFRCLOCK` and press <kbd>Enter</kbd>. The window appears.
+2. Drag the title bar to where you want it.
+3. Next time it opens in the same place, open or closed as you left it.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `.LFRCLOCK` | Opens or closes the clock. |
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| Nothing appears on the radar. | In **OTHER SET** > **Plug-ins...** check that the display you are using is in the list **Allowed to draw on types**. |
+| EuroScope says that it cannot load the plug-in. | Right-click the `.dll` file > **Properties** > tick **Unblock** > **OK**. Windows blocks files that come from the internet. |
+
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/Radar-Clock/issues) with the EuroScope version, what you did and what appeared. A picture of the screen helps a lot.
+
+## Source code
+
+The code is in [`src`](src). All the tools come from the same code: the name of the DLL tells which part is switched on (the table is in `mod199.h`).
+
+To build it: Python 3 with `pip install ziglang`, the file `EuroScopePlugIn.h` (EuroScope plug-in development files) in the folder `src/inc`, and then
+
+```
+bash src/build.sh Radar-Clock
+```
+
+## Licence
+
+GPL-3.0: [LICENSE](LICENSE). The work of other people is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). For flight simulation only.
