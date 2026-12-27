@@ -1,6 +1,5 @@
 *.obj
 *.lib
-*.dll
-*.exe
-*.zip
-src/inc/EuroScopePlugIn.h
+/src/*.dll
+/plugin/*.dll
+EuroScopePlugIn.h

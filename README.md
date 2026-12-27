@@ -2,7 +2,7 @@
 
 The radar clock, in UTC.
 
-**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Radar-Clock/releases/latest) · [Manual in PDF](manual/Radar-Clock-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Radar-Clock-Manual-EN.pdf)
 
 ![Radar Clock](images/radar-clock.png)
 
@@ -22,13 +22,13 @@ The **Radar Clock** shows the UTC time in a small window.
 
 ### What there is to download
 
-Everything is on the project page, under **Releases** (https://github.com/pmlgdfp/Radar-Clock/releases). Choose **one** of these files:
+Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| `Radar-Clock-Setup.exe` | Installer. This is the easiest way. |
-| `Radar-Clock.zip` | The plug-in, this manual and the licences, to copy by hand. |
-| `Radar-Clock.dll` | Only the plug-in. |
+| [`Radar-Clock-Setup.exe`](download/Radar-Clock-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`Radar-Clock.zip`](download/Radar-Clock.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Radar-Clock.dll`](download/Radar-Clock.dll?raw=true) | Only the plug-in. |
 
 ### With the installer
 
