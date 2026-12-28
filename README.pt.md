@@ -2,13 +2,15 @@
 
 O relógio do radar, em UTC.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Radar-Clock-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Radar-Clock/releases/latest) · [Manual em PDF](manual/Radar-Clock-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Radar-Clock/total?label=downloads)
 
 ![Radar Clock](images/radar-clock.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Radar-Clock-Quick.exe`](download/Radar-Clock-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Radar-Clock-Quick.exe`](https://github.com/pmlgdfp/Radar-Clock/releases/latest/download/Radar-Clock-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRCLOCK` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -32,14 +34,14 @@ O **Radar Clock** mostra a hora UTC numa janela pequena.
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Radar-Clock/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Radar-Clock-Quick.exe`](download/Radar-Clock-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Radar-Clock-Setup.exe`](download/Radar-Clock-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Radar-Clock.zip`](download/Radar-Clock.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Radar-Clock.dll`](download/Radar-Clock.dll?raw=true) | Só o plugin. |
+| [`Radar-Clock-Quick.exe`](https://github.com/pmlgdfp/Radar-Clock/releases/latest/download/Radar-Clock-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Radar-Clock-Setup.exe`](https://github.com/pmlgdfp/Radar-Clock/releases/latest/download/Radar-Clock-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Radar-Clock.zip`](https://github.com/pmlgdfp/Radar-Clock/releases/latest/download/Radar-Clock.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Radar-Clock.dll`](https://github.com/pmlgdfp/Radar-Clock/releases/latest/download/Radar-Clock.dll) | Só o plugin. |
 
 ### Rápido
 
