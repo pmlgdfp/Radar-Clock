@@ -1,0 +1,4 @@
+block RADAR-CLOCK
+lines TopSky.dll TopSkySettingsLocal.txt
+Window_Clock=0
+end

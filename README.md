@@ -62,6 +62,16 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 1. Close EuroScope.
 2. Copy **Radar-Clock.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
 
+### Lines of the settings
+
+Only by hand. The quick way and the installer already add them.
+
+This way the clock of TopSky stays closed, and you do not have two.
+
+| File | Where | What to type |
+|---|---|---|
+| `TopSkySettingsLocal.txt` (TopSky folder) | At the top | `Window_Clock=0` |
+
 ### Loading the plug-in in EuroScope
 
 Only for the normal way and by hand. The quick way already does this.
